@@ -1,7 +1,7 @@
 type Props = {
-  title: string;
-}
+  title?: string;
+};
 
-export default function Ticket({title}) {
-  return <div className=''>{title}</div>
+export default function Ticket({ title }: Props) {
+  return <div className="">{title}</div>;
 }
